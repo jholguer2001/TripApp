@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-//import 'package:trip_app/page2/location.dart';
+//import 'package:trip_app22/page2/location.dart';
 import 'page1/description_place.dart';
 import 'page1/review_list.dart';
 import 'page1/header_appbar.dart';

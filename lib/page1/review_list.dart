@@ -12,21 +12,24 @@ class ReviewList extends StatelessWidget {
         Review(
           pathImage: 'assets/images/girl.jpg', 
           name: 'Varuna Yasas', 
-          information: '1 review 5 photos', 
-          comment: 'There is an amazing place in Siri lanka'
-          ),
+          information: '1 review • 5 photos', 
+          comment: 'There is an amazing place in Sri Lanka',
+          stars: 5, // 5 Estrellas
+        ),
         Review(
           pathImage: 'assets/images/ann.jpg', 
-          name: 'Varuna Yasas', 
-          information: '1 review 5 photos', 
-          comment: 'There is an amazing place in Siri lanka'
-          ),
+          name: 'Ann Matthews', 
+          information: '4 reviews • 12 photos', 
+          comment: 'The views were breathtaking. Recommended!',
+          stars: 4, // 4 Estrellas
+        ),
         Review(
           pathImage: 'assets/images/people.jpg', 
-          name: 'Varuna Yasas', 
-          information: '1 review 5 photos', 
-          comment: 'There is an amazing place in Siri lanka'
-          ),        
+          name: 'John Carson', 
+          information: '2 reviews • 3 photos', 
+          comment: 'Nice place, but a bit crowded during weekends.',
+          stars: 3, // 3 Estrellas
+        ),        
       ],
     );
   }
